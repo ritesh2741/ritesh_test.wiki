@@ -9,39 +9,39 @@ Altogether, we succeded creating 9 non-duplicate user stories
 to start working on.The list of user stories along with their 
 estimates (in days) were as follows:
 
-+ Login / SignUp to the Application
-* My Estimate: 8
-* Team Estimate: 13
+* Login / SignUp to the Application
+  * My Estimate: 8
+  * Team Estimate: 13
 
-+ Take Picture with the Application
-* My Estimate: 13
-* Team Estimate: 13
+* Take Picture with the Application
+  * My Estimate: 13
+  * Team Estimate: 13
 
-+ View Reviews
-* My Estimate: 8
-* Team Estimate: 8
+* View Reviews
+  * My Estimate: 8
+  * Team Estimate: 8
 
-## View Prices of the Book
-* My Estimate: 8
-* Team Estimate: 13
+* View Prices of the Book
+  * My Estimate: 8
+  * Team Estimate: 13
 
-## View the Ratings of the Book
-* My Estimate: 8
-* Team Estimate: 8
+* View the Ratings of the Book
+  * My Estimate: 8
+  * Team Estimate: 8
 
-## Write a Review
-* My Estimate: 8
-* Team Estimate: 8
+* Write a Review
+  * My Estimate: 8
+  * Team Estimate: 8
 
-## Order Books
-* My Estimate: 13
+* Order Books
+  * My Estimate: 13
 
-## Pay with PayPal/Visa/MasterCard
-* My Estimate: 13
+* Pay with PayPal/Visa/MasterCard
+  * My Estimate: 13
 
-## View books of same category
-* My Estimate: 8
-* Team Estimate: 13
+* View books of same category
+  * My Estimate: 8
+  * Team Estimate: 13
 
 
 While Estimating the time for each user stories we had used 
