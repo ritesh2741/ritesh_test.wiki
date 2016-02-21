@@ -9,15 +9,15 @@ Altogether, we succeded creating 9 non-duplicate user stories
 to start working on.The list of user stories along with their 
 estimates (in days) were as follows:
 
-## Login / SignUp to the Application
++ Login / SignUp to the Application
 * My Estimate: 8
 * Team Estimate: 13
 
-## Take Picture with the Application
++ Take Picture with the Application
 * My Estimate: 13
 * Team Estimate: 13
 
-## View Reviews
++ View Reviews
 * My Estimate: 8
 * Team Estimate: 8
 
