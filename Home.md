@@ -25,7 +25,7 @@ their estimates (in days) were as follows:
   * Priority: 20
 
 ## View Prices of the Book
-### Description: 
+#### Description: 
 User should be able to view all the prices of the book from 
 different stores.
   * My Estimate: 8
